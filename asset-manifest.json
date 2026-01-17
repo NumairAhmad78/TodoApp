@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/NumairAhmad78/TodoApp/static/css/main.0c22c6ef.css",
+    "main.js": "/NumairAhmad78/TodoApp/static/js/main.67f62e0d.js",
+    "static/js/453.37b40076.chunk.js": "/NumairAhmad78/TodoApp/static/js/453.37b40076.chunk.js",
+    "index.html": "/NumairAhmad78/TodoApp/index.html",
+    "main.0c22c6ef.css.map": "/NumairAhmad78/TodoApp/static/css/main.0c22c6ef.css.map",
+    "main.67f62e0d.js.map": "/NumairAhmad78/TodoApp/static/js/main.67f62e0d.js.map",
+    "453.37b40076.chunk.js.map": "/NumairAhmad78/TodoApp/static/js/453.37b40076.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c22c6ef.css",
+    "static/js/main.67f62e0d.js"
+  ]
+}
